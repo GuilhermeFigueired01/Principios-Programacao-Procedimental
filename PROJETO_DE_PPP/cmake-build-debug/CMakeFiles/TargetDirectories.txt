@@ -1,0 +1,3 @@
+C:/Users/guifi/CLionProjects/PROJETO_DE_PPP/cmake-build-debug/CMakeFiles/PROJETO_DE_PPP.dir
+C:/Users/guifi/CLionProjects/PROJETO_DE_PPP/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/guifi/CLionProjects/PROJETO_DE_PPP/cmake-build-debug/CMakeFiles/rebuild_cache.dir

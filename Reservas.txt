@@ -1,0 +1,6 @@
+afonso;lavagem;29;4;2000;12;0;0;0
+joao;lavagem;29;4;2000;13;0;13;42
+amilcar;manutencao;29;4;2000;15;0;13;42
+amilcar;manutencao;29;4;2001;15;0;13;42
+amilcar;manutencao;29;4;2002;15;0;13;42
+manel;manutencao;25;8;2000;14;0;4;8
